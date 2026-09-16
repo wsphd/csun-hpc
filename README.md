@@ -43,6 +43,8 @@
 ## General Advanced Computing/Data Management
 
 * There are plenty of (non-HPC) advanced computing issues too (research and instruction).
+  * e.g., [Teaching with NRP](https://nrp.ai/education/), [NDP Education Hub](https://nationaldataplatform.org/documentation/getting-started/common-use-cases/students/), [NAIRR in the Classroom](https://nairrpilot.org/opportunities/education-call), [Fabric Teaching on Testbeds](https://github.com/teaching-on-testbeds/fabric-tutorial)
+
 
 * Ecosystem Transition: Compute
   * Beyond CPUs, there GPUs, FPGAs, DPUs, and others
